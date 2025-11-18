@@ -1,0 +1,38 @@
+body {
+    /* font-family: "Martian Mono", serif; */
+    /* font-family: "Sour Gummy", sans-serif; */
+    /* font-family: "Teko", sans-serif; */
+    font-family: "Comfortaa", sans-serif;
+    margin: 0; padding: 20px;
+}
+.faktur {
+    width: 80%;
+    margin: auto;
+}
+.header {
+    text-align: center;
+}
+.header h1
+{ margin: 0;
+}
+.info {
+    margin: 20px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+table, th, td {
+    border: 1px solid black;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+.total {
+    text-align: right;
+}
+@media print {
+    .no-print { display: none; }
+}

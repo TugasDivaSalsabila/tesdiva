@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Butik</title>
+    <link rel="stylesheet" href="adminpage.css">
+    <link rel="stylesheet" href="fonts/material-design-iconic-font/css/material-design-iconic-font.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">Syakirah Butik</div>
+        <div class="logout">
+            <a href="logout.html" id="logoutButton"><i class="fas fa-power-off"></i></a>
+        </div>
+    </div>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2></h2>
+            <ul>
+                <li><a href="adminpage.html"><i class="zmdi zmdi-account"></i> Akun Pengguna</a></li>
+                <li><a href="datacustomer.html"><i class="zmdi zmdi-accounts"></i> Data Customer</a></li>
+                <li><a href="datapesanan.html"><i class="zmdi zmdi-shopping-cart"></i> Data Pesanan</a></li>
+                <li><a href="stokbarang.html"><i class="zmdi zmdi-store"></i> Stok Barang</a></li>
+                <li><a href="riwayatpesanan.html"><i class="zmdi zmdi-file-text"></i> Riwayat Pesanan</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <h1>Daftar Akun Pengguna</h1>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pengguna</th>
+                            <th>Email</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <div id="logoutModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Apakah Anda yakin ingin logout?</h2>
+            <button id="confirmLogout">Logout</button>
+            <button id="cancelLogout">Batal</button>
+        </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

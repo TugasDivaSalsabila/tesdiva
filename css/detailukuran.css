@@ -1,0 +1,175 @@
+/* Global Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+#logoutButton {
+    color: #333;
+    margin: 20px;
+}
+
+.logout a {
+    color: #333;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.logout a:hover {
+    color: #ff5733;
+}
+
+/* Container */
+.container {
+    display: flex;
+    padding-top: 40px; 
+    position: relative; /* Pastikan container memiliki konteks posisi */
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 40px; 
+    left: 0;
+    width: 250px; /* Lebar sidebar tetap */
+    height: 100%;
+    background-color: #333;
+    padding: 20px;
+    color: #fff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    z-index: 10; /* Pastikan sidebar di bawah form */
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background-color: #6a6a6a;
+}
+
+.sidebar ul li a i {
+    margin-right: 10px;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 250px; /* Memberikan ruang untuk sidebar */
+    padding: 20px;
+    background-color: #fff;
+    flex-grow: 1;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 20; /* Pastikan form berada di atas sidebar */
+    position: relative;
+}
+
+.main-content h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.input-form {
+    background-color: #ffffff;
+    padding: 23px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100%; /* Pastikan form mengambil lebar penuh dari main-content */
+    max-width: 900px; /* Membatasi lebar maksimal form */
+    margin: 0 auto; /* Memastikan form terpusat */
+}
+
+/* Form Label and Input */
+.input-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-form input {
+    width: 100%;
+    padding: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Submit Button */
+.input-form button {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.input-form button:hover {
+    background-color: #1abc9c;
+}
+
+/* Additional Adjustments for responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column; /* Menumpuk sidebar dan content */
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 10px;
+    }
+
+    .input-form {
+        padding: 15px;
+    }
+}
